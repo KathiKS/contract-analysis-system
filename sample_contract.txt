@@ -1,0 +1,9 @@
+This Agreement is made between Alpha Technologies (the "Company") and John Smith (the "Contractor") on March 12, 2024.
+
+The Contractor agrees to provide consulting services. The Company shall pay a fee of $5,000 per month.
+
+This Agreement may be terminated by either party upon 30 days written notice.
+
+All confidential information must be protected under this Agreement.
+
+This Agreement shall be governed by the laws of the State of California.
